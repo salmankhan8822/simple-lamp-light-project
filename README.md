@@ -1,21 +1,35 @@
-#Lamp light Project
+# 💡 Lamp Light Toggle
 
-A simple JavaScript project that turns a lamp ON and OFF by clicking a button.
------
- Features
-Toggle light using a button
-Changes lamp opacity (ON/OFF effect)
-Button text updates dynamically
------
-Technologies Used
-HTML
-CSS
-JavaScript (DOM Manipulation & Event Listener)
------
-How It Works
-When button is clicked:
-If light is ON → turn it OFF
-If light is OFF → turn it ON
-Button text changes between "open lamp" and "close lamp"
------
-Built to practice JavaScript DOM and click events.
+A simple and modern JavaScript project that simulates turning a lamp on and off.  
+Click the button to toggle the lamp's light effect with a smooth animation.
+
+Live Demo
+https://study-lamp-eight.vercel.app/
+
+## ✨ Features
+
+- 💡 Turn the lamp light ON/OFF
+- 🎨 Modern dark interface
+- ✨ Smooth light transition animation
+- 🔘 Interactive toggle button
+- 📱 Responsive layout
+- ⚡ Built with vanilla JavaScript
+- 🧩 Simple and beginner-friendly code
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- CSS Gradients
+- CSS `clip-path`
+- CSS Transitions
+
+## 📂 Project Structure
+
+Lamp-Light-Toggle/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
