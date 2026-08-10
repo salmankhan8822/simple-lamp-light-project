@@ -1,12 +1,21 @@
-let openlamp = document.getElementById("openlamp");
-let light = document.querySelector(".light");
+const lampButton = document.getElementById("openlamp");
+const lampScene = document.querySelector(".lamp-scene");
+const statusText = document.getElementById("statusText");
+const statusDot = document.getElementById("statusDot");
 
-openlamp.addEventListener("click", () => {
-  if (light.style.opacity === "1") {
-    light.style.opacity = "0";
-    openlamp.textContent = "open lamp";
+let lampIsOn = false;
+
+lampButton.addEventListener("click", () => {
+  lampIsOn = !lampIsOn;
+
+  lampScene.classList.toggle("lamp-on", lampIsOn);
+  statusDot.classList.toggle("status-on", lampIsOn);
+
+  if (lampIsOn) {
+    lampButton.textContent = "Turn Off Lamp";
+    statusText.textContent = "Lamp is ON";
   } else {
-    light.style.opacity = "1";
-    openlamp.textContent = "close lamp";
+    lampButton.textContent = "Turn On Lamp";
+    statusText.textContent = "Lamp is OFF";
   }
 });
